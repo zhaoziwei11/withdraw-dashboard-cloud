@@ -13,14 +13,14 @@
     "fail_top3": "待补充(每天 15:10 任务执行后更新)",
     "demand2_note": "待补充(每天 15:10 任务执行后更新)",
     "coeff_active": {
-      "coeff": 0.753933,
-      "pooled": 0.771377,
-      "range": "2026-10-24 ~ 2026-11-22",
+      "coeff": 0.7609,
+      "pooled": 0.780628,
+      "range": "2026-10-31 ~ 2026-11-29",
       "days": 30,
-      "rows": 5828
+      "rows": 5335
     },
-    "partial_total": 8731347.88,
-    "full_total": 11319164.82,
+    "partial_total": 7922508.21,
+    "full_total": 10148895.58,
     "forecast_diff": [
       {
         "date": "2026-11-27",
@@ -1316,55 +1316,55 @@
     "today": "2026-11-30",
     "has_data": true,
     "demand2_today_pending": null,
-    "coefficient": 0.753933,
+    "coefficient": 0.7609,
     "predicted_full": null,
     "predict_mode": null,
     "predict_breakdown": null,
-    "coefficient_source": "2026-10-24 ~ 2026-11-22, 5828 行",
-    "total_partial": 8731347.88,
-    "total_full": 11319164.82
+    "coefficient_source": "2026-10-31 ~ 2026-11-29, 5335 行",
+    "total_partial": 7922508.21,
+    "total_full": 10148895.58
   },
   "coefficient": {
     "active": "1m",
     "sets": {
       "1m": {
         "label": "近1月",
-        "coeff": 0.753933,
-        "coeff_all": 0.727256,
-        "coeff_weekday": 0.753933,
-        "pooled": 0.771377,
-        "range": "2026-10-24 ~ 2026-11-22",
+        "coeff": 0.7609,
+        "coeff_all": 0.730082,
+        "coeff_weekday": 0.7609,
+        "pooled": 0.780628,
+        "range": "2026-10-31 ~ 2026-11-29",
         "days": 30,
-        "rows": 5828,
-        "total_partial": 8731347.88,
-        "total_full": 11319164.82,
-        "computed_at": "2026-11-23T14:58:17.662782"
+        "rows": 5335,
+        "total_partial": 7922508.21,
+        "total_full": 10148895.58,
+        "computed_at": "2026-11-30T10:01:12.943765"
       },
       "2m": {
         "label": "近2月",
-        "coeff": 0.744234,
-        "coeff_all": 0.691492,
-        "coeff_weekday": 0.744234,
-        "pooled": 0.754743,
-        "range": "2026-09-24 ~ 2026-11-22",
+        "coeff": 0.743221,
+        "coeff_all": 0.703689,
+        "coeff_weekday": 0.743221,
+        "pooled": 0.752394,
+        "range": "2026-10-01 ~ 2026-11-29",
         "days": 60,
-        "rows": 9639,
-        "total_partial": 14101203.89,
-        "total_full": 18683442.06,
-        "computed_at": "2026-11-23T14:58:17.662782"
+        "rows": 10003,
+        "total_partial": 14581498.96,
+        "total_full": 19380149.85,
+        "computed_at": "2026-11-30T10:01:12.943765"
       },
       "3m": {
         "label": "近3月",
-        "coeff": 0.721855,
-        "coeff_all": 0.6788,
-        "coeff_weekday": 0.721855,
-        "pooled": 0.740077,
-        "range": "2026-08-25 ~ 2026-11-22",
+        "coeff": 0.725869,
+        "coeff_all": 0.680157,
+        "coeff_weekday": 0.725869,
+        "pooled": 0.743092,
+        "range": "2026-09-01 ~ 2026-11-29",
         "days": 90,
-        "rows": 12545,
-        "total_partial": 18715252.65,
-        "total_full": 25288250.24,
-        "computed_at": "2026-11-23T14:58:17.662782"
+        "rows": 12092,
+        "total_partial": 17547954.01,
+        "total_full": 23614791.68,
+        "computed_at": "2026-11-30T10:01:12.943765"
       }
     }
   },
@@ -3382,42 +3382,42 @@
       "sets": {
         "1m": {
           "label": "1m",
-          "coeff": 0.641926,
-          "coeff_all": 0.621133,
-          "coeff_weekday": 0.641926,
-          "pooled": 0.760758,
-          "range": "2026-10-24 ~ 2026-11-22",
-          "days": 30,
-          "rows": 1860,
-          "total_partial": 12086605.85,
-          "total_full": 15887583.18,
-          "computed_at": "2026-11-23T10:13:59.563868"
+          "coeff": 0.658384,
+          "coeff_all": 0.617261,
+          "coeff_weekday": 0.658384,
+          "pooled": 0.763053,
+          "range": "2026-11-04 ~ 2026-11-29",
+          "days": 26,
+          "rows": 1990,
+          "total_partial": 11997031.47,
+          "total_full": 15722406.07,
+          "computed_at": "2026-11-30T10:14:34.095388"
         },
         "2m": {
           "label": "2m",
-          "coeff": 0.614146,
-          "coeff_all": 0.603334,
-          "coeff_weekday": 0.614146,
-          "pooled": 0.754302,
-          "range": "2026-10-22 ~ 2026-11-22",
-          "days": 32,
+          "coeff": 0.658384,
+          "coeff_all": 0.617261,
+          "coeff_weekday": 0.658384,
+          "pooled": 0.763053,
+          "range": "2026-11-04 ~ 2026-11-29",
+          "days": 26,
           "rows": 1990,
-          "total_partial": 12191010.24,
-          "total_full": 16161984.5,
-          "computed_at": "2026-11-23T10:13:59.563868"
+          "total_partial": 11997031.47,
+          "total_full": 15722406.07,
+          "computed_at": "2026-11-30T10:14:34.095388"
         },
         "3m": {
           "label": "3m",
-          "coeff": 0.614146,
-          "coeff_all": 0.603334,
-          "coeff_weekday": 0.614146,
-          "pooled": 0.754302,
-          "range": "2026-10-22 ~ 2026-11-22",
-          "days": 32,
+          "coeff": 0.658384,
+          "coeff_all": 0.617261,
+          "coeff_weekday": 0.658384,
+          "pooled": 0.763053,
+          "range": "2026-11-04 ~ 2026-11-29",
+          "days": 26,
           "rows": 1990,
-          "total_partial": 12191010.24,
-          "total_full": 16161984.5,
-          "computed_at": "2026-11-23T10:13:59.563868"
+          "total_partial": 11997031.47,
+          "total_full": 15722406.07,
+          "computed_at": "2026-11-30T10:14:34.095388"
         }
       }
     },
