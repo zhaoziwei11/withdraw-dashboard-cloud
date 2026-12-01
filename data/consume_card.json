@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-11-30 11:32:32",
+  "generated_at": "2026-12-01 11:32:30",
   "accounts": {
-    "total_issued": 68310674.51,
-    "total_consumed": 66883864.07,
-    "total_balance": 1426810.44,
+    "total_issued": 68417371.36,
+    "total_consumed": 66995991.31,
+    "total_balance": 1421380.05,
     "card_count": 2,
     "cards": [
       {
         "company": "江西旭茂运输有限公司",
         "card_name": "旭茂消费卡",
         "stores": "",
-        "issued": 68310674.51,
-        "consumed": 66883864.07,
-        "balance": 1426810.44
+        "issued": 68417371.36,
+        "consumed": 66995991.31,
+        "balance": 1421380.05
       },
       {
         "company": "江西旭茂运输有限公司",
@@ -23,7 +23,7 @@
         "balance": 0.0
       }
     ],
-    "updated_at": "2026-11-30 11:30:53"
+    "updated_at": "2026-12-01 11:30:42"
   },
   "daily": [
     {
@@ -3356,9 +3356,25 @@
           "count": 75
         }
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "card_amount": 75557.24,
+      "card_count": 88,
+      "balance_amount": 19430.3,
+      "balance_count": 9,
+      "total_amount": 94987.54,
+      "total_count": 97,
+      "types": [
+        {
+          "type": "商城消费",
+          "amount": 94987.54,
+          "count": 97
+        }
+      ]
     }
   ],
-  "stat_range": "2026-11-27 ~ 2026-11-29",
+  "stat_range": "2026-11-30 ~ 2026-11-30",
   "monthly": [
     {
       "month": "2025-01",
@@ -3866,20 +3882,38 @@
     {
       "month": "2026-11",
       "_auto": true,
-      "car_count": 23976,
-      "due_amount": 21116575.65,
-      "paid_freight": 17952088.24,
+      "car_count": 24603,
+      "due_amount": 21644137.78,
+      "paid_freight": 18479650.37,
       "pre_issued": 3164487.41,
       "_auto_from_settlement": true,
       "card_withdraw": 12339.29,
       "actual_issued": 3152148.12,
-      "issued_ratio": 0.149274,
-      "card_consume": 2932866.58,
-      "card_daily7": 68636.26,
-      "consume_ratio": 0.930434,
-      "balance_ratio": 0.010131,
-      "balance_consume": 181877.77,
-      "balance_daily7": 4906.52
+      "issued_ratio": 0.145635,
+      "card_consume": 3008423.82,
+      "card_daily7": 66237.4,
+      "consume_ratio": 0.954404,
+      "balance_ratio": 0.010893,
+      "balance_consume": 201308.07,
+      "balance_daily7": 7223.71
+    },
+    {
+      "month": "2026-12",
+      "_auto": true,
+      "car_count": 528,
+      "due_amount": 492062.77,
+      "paid_freight": 385365.92,
+      "pre_issued": 106696.85,
+      "_auto_from_settlement": true,
+      "card_withdraw": 0.0,
+      "actual_issued": 106696.85,
+      "issued_ratio": 0.216836,
+      "card_consume": 0,
+      "card_daily7": 0.0,
+      "consume_ratio": 0.0,
+      "balance_ratio": 0.0,
+      "uninvoiced": null,
+      "invoiced": null
     }
   ],
   "seeded_at": "2026-09-11 11:48:57",
@@ -4588,6 +4622,20 @@
       "accounts_issued": 68310674.51,
       "accounts_consumed": 66883864.07,
       "accounts_balance": 1426810.44,
+      "status": "success",
+      "note": "车主结算单已更新"
+    },
+    {
+      "run_at": "2026-12-01 11:32:30",
+      "stat_range": "2026-11-30 ~ 2026-11-30",
+      "day_count": 1,
+      "card_amount": 75557.24,
+      "balance_amount": 19430.3,
+      "total_amount": 94987.54,
+      "total_count": 97,
+      "accounts_issued": 68417371.36,
+      "accounts_consumed": 66995991.31,
+      "accounts_balance": 1421380.05,
       "status": "success",
       "note": "车主结算单已更新"
     }
