@@ -1,15 +1,15 @@
 {
   "report": {
     "date": "2026-12-01",
-    "generated_at": "2026-11-30 09:26:26",
+    "generated_at": "2026-12-01 08:54:40",
     "fail_generated_at": "2026-11-30 17:09:23",
     "demand2_generated_at": "2026-11-30 17:09:40",
     "source": "https://chengyun.91msl.com/financial-center/settlement-manage/carrier-withdrawal-manage",
     "stat_range": "创建时间 = 2026-11-30 ~ 2026-11-30",
-    "pending_amount": 207894.51,
-    "pending_count": 158,
-    "all_amount": null,
-    "all_count": null,
+    "pending_amount": 681847.58,
+    "pending_count": 342,
+    "all_amount": 681847.5800000003,
+    "all_count": 342,
     "fail_top3": "待补充(每天 15:10 任务执行后更新)",
     "demand2_note": "待补充(每天 15:10 任务执行后更新)",
     "coeff_active": {
@@ -60,6 +60,21 @@
     ]
   },
   "history": [
+    {
+      "run_date": "2026-12-01",
+      "pending_amount": 681847.58,
+      "pending_count": 342,
+      "today_15": null,
+      "coefficient": "",
+      "predicted_full": null,
+      "actual_next_day_09": null,
+      "diff": null,
+      "diff_pct": "",
+      "status": "",
+      "daily": [],
+      "stat_range_start": "2026-11-30",
+      "stat_range_end": "2026-11-30"
+    },
     {
       "run_date": "2026-11-30",
       "pending_amount": 207894.51,
@@ -1314,7 +1329,7 @@
   ],
   "predict": {
     "today": "2026-12-01",
-    "has_data": false,
+    "has_data": true,
     "demand2_today_pending": null,
     "coefficient": 0.7609,
     "predicted_full": null,
@@ -2153,9 +2168,9 @@
   ],
   "status": {
     "today": "2026-12-01",
-    "report_exists": false,
-    "report_time": null,
-    "pending_status": "未生成",
+    "report_exists": true,
+    "report_time": "2026-12-01 08:54:40",
+    "pending_status": "已生成 ¥681,847.58 / 342 笔",
     "fail_status": "未运行"
   },
   "settings": {
