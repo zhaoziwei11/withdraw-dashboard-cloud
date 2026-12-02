@@ -2270,22 +2270,34 @@
     "pending_amount": 392004.77,
     "pending_count": 52,
     "generated_at": "2026-12-02 08:54:57",
-    "fail_generated_at": "2026-12-01 15:11:06",
-    "demand2_generated_at": "2026-12-01 15:11:59",
-    "fail_top3": "1. 司机姓名：-<br>手机号：-<br>银行卡号：6230521660029640875<br>提现金额：¥4,998.00<br>交易状态：失败<br>失败原因：(页面未显示失败原因)",
+    "fail_generated_at": "2026-12-02 15:11:43",
+    "demand2_generated_at": "2026-12-02 15:12:32",
+    "fail_top3": "1. 司机姓名：-<br>手机号：-<br>银行卡号：6230521660029640875<br>提现金额：¥6,030.00<br>交易状态：失败<br>失败原因：(页面未显示失败原因)",
     "fail_records": [
       {
         "driver_name": "",
         "phone": "",
         "card": "6230521660029640875",
-        "amount": 4998.0,
+        "amount": 6030.0,
         "status": "失败",
         "reason": "(页面未显示失败原因)"
       }
     ],
-    "predict": null,
+    "predict": {
+      "today": "2026-12-02",
+      "has_data": true,
+      "demand2_today_pending": 258638.4,
+      "coefficient": 0.658384,
+      "predicted_full": 392838.22,
+      "predict_mode": "weekday",
+      "predict_input": 258638.4,
+      "predict_breakdown": null,
+      "coefficient_source": "自动计算",
+      "total_partial": 258638.4,
+      "total_full": 392838.22
+    },
     "stat_range": "创建时间 = 2026-12-01 ~ 2026-12-01",
-    "fail_stat_range": "创建时间 = 2026-11-30 ~ 2026-11-30",
+    "fail_stat_range": "创建时间 = 2026-12-01 ~ 2026-12-01",
     "history": [
       {
         "run_date": "2026-09-03",
@@ -3471,13 +3483,13 @@
         "stat_range_start": "2026-12-01",
         "stat_range_end": "2026-12-01",
         "generated_at": "2026-12-02 08:54:57",
-        "today_15": null,
-        "coefficient": "",
-        "predicted_full": null,
+        "today_15": 258638.4,
+        "coefficient": "0.658384",
+        "predicted_full": 392838.22,
         "actual_next_day_09": null,
         "diff": null,
         "diff_pct": "",
-        "status": "",
+        "status": "pending",
         "daily": []
       }
     ],
