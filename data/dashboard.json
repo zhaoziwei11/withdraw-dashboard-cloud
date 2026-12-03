@@ -2297,7 +2297,7 @@
     "pending_count": 21,
     "generated_at": "2026-12-03 08:54:57",
     "fail_generated_at": "2026-12-02 15:11:43",
-    "demand2_generated_at": "2026-12-02 15:12:32",
+    "demand2_generated_at": "2026-12-03 15:12:53",
     "fail_top3": "1. 司机姓名：-<br>手机号：-<br>银行卡号：6230521660029640875<br>提现金额：¥6,030.00<br>交易状态：失败<br>失败原因：(页面未显示失败原因)",
     "fail_records": [
       {
@@ -2309,7 +2309,19 @@
         "reason": "(页面未显示失败原因)"
       }
     ],
-    "predict": null,
+    "predict": {
+      "today": "2026-12-03",
+      "has_data": true,
+      "demand2_today_pending": 70050.38,
+      "coefficient": 0.658384,
+      "predicted_full": 106397.45,
+      "predict_mode": "weekday",
+      "predict_input": 70050.38,
+      "predict_breakdown": null,
+      "coefficient_source": "自动计算",
+      "total_partial": 70050.38,
+      "total_full": 106397.45
+    },
     "stat_range": "创建时间 = 2026-12-02 ~ 2026-12-02",
     "fail_stat_range": "创建时间 = 2026-12-01 ~ 2026-12-01",
     "history": [
@@ -3513,13 +3525,13 @@
         "stat_range_start": "2026-12-02",
         "stat_range_end": "2026-12-02",
         "generated_at": "2026-12-03 08:54:57",
-        "today_15": null,
-        "coefficient": "",
-        "predicted_full": null,
+        "today_15": 70050.38,
+        "coefficient": "0.658384",
+        "predicted_full": 106397.45,
         "actual_next_day_09": null,
         "diff": null,
         "diff_pct": "",
-        "status": "",
+        "status": "pending",
         "daily": []
       }
     ],
