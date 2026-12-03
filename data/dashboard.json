@@ -1,15 +1,15 @@
 {
   "report": {
     "date": "2026-12-03",
-    "generated_at": "2026-12-02 08:53:40",
+    "generated_at": "2026-12-03 08:54:00",
     "fail_generated_at": "2026-12-01 15:10:24",
     "demand2_generated_at": "2026-12-02 15:11:19",
     "source": "https://chengyun.91msl.com/financial-center/settlement-manage/carrier-withdrawal-manage",
     "stat_range": "创建时间 = 2026-12-02 ~ 2026-12-02",
-    "pending_amount": 472783.2,
-    "pending_count": 256,
-    "all_amount": null,
-    "all_count": null,
+    "pending_amount": 488824.76,
+    "pending_count": 286,
+    "all_amount": 488824.76000000007,
+    "all_count": 286,
     "fail_top3": "待补充(每天 15:10 任务执行后更新)",
     "demand2_note": "待补充(每天 15:10 任务执行后更新)",
     "coeff_active": {
@@ -25,9 +25,9 @@
       {
         "date": "2026-12-02",
         "predicted": 443917.03,
-        "actual": null,
-        "diff": null,
-        "pct": null
+        "actual": 488824.76,
+        "diff": 44907.73,
+        "pct": "10.12%"
       },
       {
         "date": "2026-12-01",
@@ -61,16 +61,31 @@
   },
   "history": [
     {
+      "run_date": "2026-12-03",
+      "pending_amount": 488824.76,
+      "pending_count": 286,
+      "today_15": null,
+      "coefficient": "",
+      "predicted_full": null,
+      "actual_next_day_09": null,
+      "diff": null,
+      "diff_pct": "",
+      "status": "",
+      "daily": [],
+      "stat_range_start": "2026-12-02",
+      "stat_range_end": "2026-12-02"
+    },
+    {
       "run_date": "2026-12-02",
       "pending_amount": 472783.2,
       "pending_count": 256,
       "today_15": 337776.47,
       "coefficient": "0.7609",
       "predicted_full": 443917.03,
-      "actual_next_day_09": null,
-      "diff": null,
-      "diff_pct": "",
-      "status": "pending",
+      "actual_next_day_09": 488824.76,
+      "diff": 44907.73,
+      "diff_pct": "10.12",
+      "status": "compared",
       "daily": [],
       "stat_range_start": "2026-12-01",
       "stat_range_end": "2026-12-01"
@@ -1344,7 +1359,7 @@
   ],
   "predict": {
     "today": "2026-12-03",
-    "has_data": false,
+    "has_data": true,
     "demand2_today_pending": null,
     "coefficient": 0.7609,
     "predicted_full": null,
@@ -1405,10 +1420,10 @@
       "coefficient": "0.760900",
       "predicted_full": 443917.03,
       "mode": "weekday",
-      "actual_next_day_09": null,
-      "diff": null,
-      "diff_pct": "",
-      "status": "pending"
+      "actual_next_day_09": 488824.76,
+      "diff": 44907.73,
+      "diff_pct": "10.12",
+      "status": "compared"
     },
     {
       "predict_date": "2026-12-01",
@@ -2205,9 +2220,9 @@
   ],
   "status": {
     "today": "2026-12-03",
-    "report_exists": false,
-    "report_time": null,
-    "pending_status": "未生成",
+    "report_exists": true,
+    "report_time": "2026-12-03 08:54:00",
+    "pending_status": "已生成 ¥488,824.76 / 286 笔",
     "fail_status": "未运行"
   },
   "settings": {
