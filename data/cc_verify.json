@@ -1,23 +1,21 @@
 {
-  "generated_at": "2026-12-02 13:11:27",
+  "generated_at": "2026-12-03 13:11:45",
   "ok": false,
   "summary": {
     "months_checked": 24,
-    "ok": 22,
+    "ok": 23,
     "lag": 0,
-    "diff": 2,
+    "diff": 1,
     "issue_months": [
-      "2026-11",
-      "2026-12"
+      "2026-11"
     ],
     "diff_months": [
-      "2026-11",
-      "2026-12"
+      "2026-11"
     ],
-    "page_snapshot": "2026-12-02 11:32:30",
-    "card_csv_snapshot": "2026-12-02 13:01:10",
-    "balance_csv_snapshot": "2026-12-02 13:01:10",
-    "settle_csv_snapshot": "2026-12-02 13:02:19",
+    "page_snapshot": "2026-12-03 11:32:13",
+    "card_csv_snapshot": "2026-12-03 13:01:17",
+    "balance_csv_snapshot": "2026-12-03 13:01:17",
+    "settle_csv_snapshot": "2026-12-03 13:02:32",
     "daily_covered_from": "2026-03"
   },
   "checks": [
@@ -851,8 +849,8 @@
         {
           "key": "card",
           "label": "消费卡消费金额",
-          "page": 147419.66,
-          "detail": 147419.66,
+          "page": 281580.59,
+          "detail": 281580.59,
           "diff": 0.0,
           "kind": "ok",
           "note": ""
@@ -860,35 +858,26 @@
         {
           "key": "balance",
           "label": "余额消费金额",
-          "page": 0.0,
-          "detail": 13806.0,
-          "diff": -13806.0,
-          "kind": "diff",
-          "note": "页面与明细、每日都不一致，需要核查"
+          "page": 20890.0,
+          "detail": 20890.0,
+          "diff": 0.0,
+          "kind": "ok",
+          "note": ""
         },
         {
           "key": "pre_issued",
           "label": "消费卡预发放金额",
-          "page": 106917.85,
-          "detail": 251088.5,
-          "diff": -144170.65,
-          "kind": "lag",
-          "note": "消费卡预发放（结算池）为采集时点快照，当月当日新结算单尚未全部进入池；明细 CSV 含全量，故页面 ≤ 明细（差 -144,170.65）。属采集时点差，次日自动收敛"
-        },
-        {
-          "key": "balance_vs_daily",
-          "label": "余额消费金额（对比每日合计）",
-          "page": 0.0,
-          "detail": 13806.0,
-          "diff": -13806.0,
-          "kind": "diff",
-          "note": "页面月度与每日数据自相矛盾（同一次生成的 JSON 内部不一致）"
+          "page": 398252.65,
+          "detail": 398252.65,
+          "diff": 0.0,
+          "kind": "ok",
+          "note": ""
         },
         {
           "key": "card_served",
           "label": "消费卡消费金额（对比 Pages 导出文件）",
-          "page": 147419.66,
-          "detail": 147419.66,
+          "page": 281580.59,
+          "detail": 281580.59,
           "diff": 0.0,
           "kind": "ok",
           "note": "直接读用户点「导出明细」下载到的那份 xlsx（同一 URL）"
@@ -896,52 +885,24 @@
         {
           "key": "balance_served",
           "label": "余额消费金额（对比 Pages 导出文件）",
-          "page": 0.0,
-          "detail": 13806.0,
-          "diff": -13806.0,
-          "kind": "diff",
+          "page": 20890.0,
+          "detail": 20890.0,
+          "diff": 0.0,
+          "kind": "ok",
           "note": "直接读用户点「导出明细」下载到的那份 xlsx（同一 URL）"
         },
         {
           "key": "pre_issued_served",
           "label": "消费卡预发放金额（对比 Pages 导出文件）",
-          "page": 106917.85,
-          "detail": 251088.5,
-          "diff": -144170.65,
-          "kind": "diff",
+          "page": 398252.65,
+          "detail": 398252.65,
+          "diff": 0.0,
+          "kind": "ok",
           "note": "直接读用户点「导出明细」下载到的那份 xlsx（同一 URL）"
         }
       ],
-      "status": "diff",
-      "issues": [
-        {
-          "key": "balance",
-          "label": "余额消费金额",
-          "page": 0.0,
-          "detail": 13806.0,
-          "diff": -13806.0,
-          "kind": "diff",
-          "note": "页面与明细、每日都不一致，需要核查"
-        },
-        {
-          "key": "pre_issued",
-          "label": "消费卡预发放金额",
-          "page": 106917.85,
-          "detail": 251088.5,
-          "diff": -144170.65,
-          "kind": "lag",
-          "note": "消费卡预发放（结算池）为采集时点快照，当月当日新结算单尚未全部进入池；明细 CSV 含全量，故页面 ≤ 明细（差 -144,170.65）。属采集时点差，次日自动收敛"
-        },
-        {
-          "key": "balance_vs_daily",
-          "label": "余额消费金额（对比每日合计）",
-          "page": 0.0,
-          "detail": 13806.0,
-          "diff": -13806.0,
-          "kind": "diff",
-          "note": "页面月度与每日数据自相矛盾（同一次生成的 JSON 内部不一致）"
-        }
-      ]
+      "status": "ok",
+      "issues": []
     }
   ],
   "exports": {
@@ -1057,28 +1018,28 @@
     },
     "2026-11": {
       "exists": true,
-      "mtime": "2026-12-02 13:03:31",
-      "size": 5116481
+      "mtime": "2026-12-03 13:03:56",
+      "size": 5116480
     },
     "2026-12": {
       "exists": true,
-      "mtime": "2026-12-02 13:03:34",
-      "size": 404042
+      "mtime": "2026-12-03 13:04:01",
+      "size": 595710
     }
   },
   "served": {
     "2026-12": {
       "消费卡收支明细统计": {
-        "sum": 147419.66,
-        "rows": 146
+        "sum": 281580.59,
+        "rows": 279
       },
       "马上来旗舰版账户": {
-        "sum": 13806.0,
-        "rows": 14
+        "sum": 20890.0,
+        "rows": 25
       },
       "车主结算单": {
-        "sum": 251088.5,
-        "rows": 1389
+        "sum": 398252.65,
+        "rows": 2353
       }
     },
     "2026-11": {
