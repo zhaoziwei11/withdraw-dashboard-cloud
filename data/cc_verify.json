@@ -1,21 +1,22 @@
 {
-  "generated_at": "2026-12-03 13:11:45",
+  "generated_at": "2026-12-04 13:11:54",
   "ok": false,
   "summary": {
     "months_checked": 24,
-    "ok": 23,
-    "lag": 0,
+    "ok": 22,
+    "lag": 1,
     "diff": 1,
     "issue_months": [
-      "2026-11"
+      "2026-11",
+      "2026-12"
     ],
     "diff_months": [
       "2026-11"
     ],
-    "page_snapshot": "2026-12-03 11:32:13",
-    "card_csv_snapshot": "2026-12-03 13:01:17",
-    "balance_csv_snapshot": "2026-12-03 13:01:17",
-    "settle_csv_snapshot": "2026-12-03 13:02:32",
+    "page_snapshot": "2026-12-04 11:32:17",
+    "card_csv_snapshot": "2026-12-04 13:01:03",
+    "balance_csv_snapshot": "2026-12-04 13:01:03",
+    "settle_csv_snapshot": "2026-12-04 13:02:08",
     "daily_covered_from": "2026-03"
   },
   "checks": [
@@ -849,8 +850,8 @@
         {
           "key": "card",
           "label": "消费卡消费金额",
-          "page": 281580.59,
-          "detail": 281580.59,
+          "page": 428937.69,
+          "detail": 428937.69,
           "diff": 0.0,
           "kind": "ok",
           "note": ""
@@ -858,8 +859,8 @@
         {
           "key": "balance",
           "label": "余额消费金额",
-          "page": 20890.0,
-          "detail": 20890.0,
+          "page": 25425.62,
+          "detail": 25425.62,
           "diff": 0.0,
           "kind": "ok",
           "note": ""
@@ -867,17 +868,17 @@
         {
           "key": "pre_issued",
           "label": "消费卡预发放金额",
-          "page": 398252.65,
-          "detail": 398252.65,
-          "diff": 0.0,
-          "kind": "ok",
-          "note": ""
+          "page": 522439.93,
+          "detail": 522655.9,
+          "diff": -215.97,
+          "kind": "lag",
+          "note": "消费卡预发放（结算池）为采集时点快照，当月当日新结算单尚未全部进入池；明细 CSV 含全量，故页面 ≤ 明细（差 -215.97）。属采集时点差，次日自动收敛"
         },
         {
           "key": "card_served",
           "label": "消费卡消费金额（对比 Pages 导出文件）",
-          "page": 281580.59,
-          "detail": 281580.59,
+          "page": 428937.69,
+          "detail": 428937.69,
           "diff": 0.0,
           "kind": "ok",
           "note": "直接读用户点「导出明细」下载到的那份 xlsx（同一 URL）"
@@ -885,8 +886,8 @@
         {
           "key": "balance_served",
           "label": "余额消费金额（对比 Pages 导出文件）",
-          "page": 20890.0,
-          "detail": 20890.0,
+          "page": 25425.62,
+          "detail": 25425.62,
           "diff": 0.0,
           "kind": "ok",
           "note": "直接读用户点「导出明细」下载到的那份 xlsx（同一 URL）"
@@ -894,15 +895,25 @@
         {
           "key": "pre_issued_served",
           "label": "消费卡预发放金额（对比 Pages 导出文件）",
-          "page": 398252.65,
-          "detail": 398252.65,
-          "diff": 0.0,
-          "kind": "ok",
+          "page": 522439.93,
+          "detail": 522655.9,
+          "diff": -215.97,
+          "kind": "lag",
           "note": "直接读用户点「导出明细」下载到的那份 xlsx（同一 URL）"
         }
       ],
-      "status": "ok",
-      "issues": []
+      "status": "lag",
+      "issues": [
+        {
+          "key": "pre_issued",
+          "label": "消费卡预发放金额",
+          "page": 522439.93,
+          "detail": 522655.9,
+          "diff": -215.97,
+          "kind": "lag",
+          "note": "消费卡预发放（结算池）为采集时点快照，当月当日新结算单尚未全部进入池；明细 CSV 含全量，故页面 ≤ 明细（差 -215.97）。属采集时点差，次日自动收敛"
+        }
+      ]
     }
   ],
   "exports": {
@@ -1018,28 +1029,28 @@
     },
     "2026-11": {
       "exists": true,
-      "mtime": "2026-12-03 13:03:56",
+      "mtime": "2026-12-04 13:03:18",
       "size": 5116480
     },
     "2026-12": {
       "exists": true,
-      "mtime": "2026-12-03 13:04:01",
-      "size": 595710
+      "mtime": "2026-12-04 13:03:25",
+      "size": 787215
     }
   },
   "served": {
     "2026-12": {
       "消费卡收支明细统计": {
-        "sum": 281580.59,
-        "rows": 279
+        "sum": 428937.69,
+        "rows": 437
       },
       "马上来旗舰版账户": {
-        "sum": 20890.0,
-        "rows": 25
+        "sum": 25425.62,
+        "rows": 32
       },
       "车主结算单": {
-        "sum": 398252.65,
-        "rows": 2353
+        "sum": 522655.9,
+        "rows": 3165
       }
     },
     "2026-11": {
