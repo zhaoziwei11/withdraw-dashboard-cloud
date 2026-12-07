@@ -1,17 +1,17 @@
 {
   "report": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "generated_at": "2026-12-07 10:35:06",
     "fail_generated_at": "2026-12-07 15:10:25",
     "demand2_generated_at": "2026-12-07 15:10:43",
     "source": "https://chengyun.91msl.com/financial-center/settlement-manage/carrier-withdrawal-manage",
-    "stat_range": "创建时间 = 2026-12-04 ~ 2026-12-06",
+    "stat_range": "创建时间 = 2026-12-07 ~ 2026-12-07",
     "pending_amount": 449465.48,
     "pending_count": 271,
-    "all_amount": 449465.4799999999,
-    "all_count": 271,
+    "all_amount": null,
+    "all_count": null,
     "fail_top3": "1. 司机姓名：王伟<br>手机号：15129716275<br>银行卡号：6221807900011242205<br>提现金额：¥9,000.00<br>交易状态：提现失败<br>失败原因：收款账户为II、III类账户，超过日累计限额",
-    "demand2_note": "当天 0~15 点待提现 <b>¥472,592.99</b> · 系数 <b>0.773907</b> · 预测周一算法(上周五~周日合计) <b>¥450,100.92</b>",
+    "demand2_note": "待补充(每天 15:10 任务执行后更新)",
     "coeff_active": {
       "coeff": 0.773907,
       "pooled": 0.781436,
@@ -1404,21 +1404,13 @@
     }
   ],
   "predict": {
-    "today": "2026-12-07",
-    "has_data": true,
-    "demand2_today_pending": 472592.99,
+    "today": "2026-12-08",
+    "has_data": false,
+    "demand2_today_pending": null,
     "coefficient": 0.773907,
-    "predicted_full": 450100.92,
-    "predict_mode": "monday",
-    "predict_breakdown": {
-      "fri_date": "2026-12-04",
-      "fri_partial": 232747.96,
-      "fri_full_pred": 300744.09,
-      "sat_date": "2026-12-05",
-      "sat_full": 93034.7,
-      "sun_date": "2026-12-06",
-      "sun_full": 56322.13
-    },
+    "predicted_full": null,
+    "predict_mode": null,
+    "predict_breakdown": null,
     "coefficient_source": "2026-11-07 ~ 2026-12-06, 5855 行",
     "total_partial": 8779563.51,
     "total_full": 11235169.7
@@ -2306,11 +2298,11 @@
     }
   ],
   "status": {
-    "today": "2026-12-07",
-    "report_exists": true,
-    "report_time": "2026-12-07 15:10:43",
-    "pending_status": "已生成 ¥449,465.48 / 271 笔",
-    "fail_status": "有失败 (1 条)"
+    "today": "2026-12-08",
+    "report_exists": false,
+    "report_time": null,
+    "pending_status": "未生成",
+    "fail_status": "未运行"
   },
   "settings": {
     "pending": {
@@ -2366,38 +2358,18 @@
   },
   "_synced_from": "local-files-v2",
   "withdrawal": {
-    "date": "2026-12-07",
-    "collected": true,
-    "collected_note": null,
-    "pending_amount": 0.0,
-    "pending_count": 0,
-    "generated_at": "2026-12-07 10:36:14",
+    "date": "2026-12-08",
+    "collected": false,
+    "collected_note": "今日(2026-12-08)尚未采集到提现管理数据，当前显示的是最近一次成功采集（运行日 2026-12-04）的值。最常见原因是提现管理站点登录态失效，需人工重新登录后补跑。",
+    "pending_amount": 147431.49,
+    "pending_count": 20,
+    "generated_at": "2026-12-04 08:55:02",
     "fail_generated_at": "2026-12-07 15:11:36",
     "demand2_generated_at": "2026-12-07 15:12:22",
-    "fail_top3": "无提现失败",
+    "fail_top3": "待补充(每天 15:10 失败核查任务执行后更新)",
     "fail_records": [],
-    "predict": {
-      "today": "2026-12-07",
-      "has_data": true,
-      "demand2_today_pending": 49142.02,
-      "coefficient": 0.65395,
-      "predicted_full": 198052.53,
-      "predict_mode": "monday",
-      "predict_input": 15131.0,
-      "predict_breakdown": {
-        "fri_date": "2026-12-04",
-        "fri_partial": 15131.0,
-        "fri_full_pred": 23137.85,
-        "sat_date": "2026-12-05",
-        "sat_full": 76640.04,
-        "sun_date": "2026-12-06",
-        "sun_full": 98274.64
-      },
-      "coefficient_source": "自动计算",
-      "total_partial": 49142.02,
-      "total_full": 198052.53
-    },
-    "stat_range": "创建时间 = 2026-12-04 ~ 2026-12-06",
+    "predict": null,
+    "stat_range": "创建时间 = 2026-12-03 ~ 2026-12-03",
     "fail_stat_range": "创建时间 = 2026-12-04 ~ 2026-12-06",
     "history": [
       {
