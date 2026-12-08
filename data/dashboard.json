@@ -1,17 +1,17 @@
 {
   "report": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "generated_at": "2026-12-08 08:54:23",
     "fail_generated_at": "2026-12-08 15:10:53",
     "demand2_generated_at": "2026-12-08 15:11:12",
     "source": "https://chengyun.91msl.com/financial-center/settlement-manage/carrier-withdrawal-manage",
-    "stat_range": "创建时间 = 2026-12-07 ~ 2026-12-07",
+    "stat_range": "创建时间 = 2026-12-08 ~ 2026-12-08",
     "pending_amount": 759898.06,
     "pending_count": 311,
-    "all_amount": 759898.06,
-    "all_count": 311,
+    "all_amount": null,
+    "all_count": null,
     "fail_top3": "无提现失败",
-    "demand2_note": "当天 0~15 点待提现 <b>¥131,123.54</b> · 系数 <b>0.773907</b> · 预测当天全天(0~24) <b>¥169,430.62</b>",
+    "demand2_note": "待补充(每天 15:10 任务执行后更新)",
     "coeff_active": {
       "coeff": 0.773907,
       "pooled": 0.781436,
@@ -1419,12 +1419,12 @@
     }
   ],
   "predict": {
-    "today": "2026-12-08",
-    "has_data": true,
-    "demand2_today_pending": 131123.54,
+    "today": "2026-12-09",
+    "has_data": false,
+    "demand2_today_pending": null,
     "coefficient": 0.773907,
-    "predicted_full": 169430.62,
-    "predict_mode": "weekday",
+    "predicted_full": null,
+    "predict_mode": null,
     "predict_breakdown": null,
     "coefficient_source": "2026-11-07 ~ 2026-12-06, 5855 行",
     "total_partial": 8779563.51,
@@ -2324,11 +2324,11 @@
     }
   ],
   "status": {
-    "today": "2026-12-08",
-    "report_exists": true,
-    "report_time": "2026-12-08 15:11:12",
-    "pending_status": "已生成 ¥759,898.06 / 311 笔",
-    "fail_status": "无失败"
+    "today": "2026-12-09",
+    "report_exists": false,
+    "report_time": null,
+    "pending_status": "未生成",
+    "fail_status": "未运行"
   },
   "settings": {
     "pending": {
@@ -2384,29 +2384,17 @@
   },
   "_synced_from": "local-files-v2",
   "withdrawal": {
-    "date": "2026-12-08",
-    "collected": true,
-    "collected_note": null,
+    "date": "2026-12-09",
+    "collected": false,
+    "collected_note": "今日(2026-12-09)尚未采集到提现管理数据，当前显示的是最近一次成功采集（运行日 2026-12-08）的值。最常见原因是提现管理站点登录态失效，需人工重新登录后补跑。",
     "pending_amount": 73734.87,
     "pending_count": 15,
     "generated_at": "2026-12-08 08:55:19",
     "fail_generated_at": "2026-12-08 15:12:04",
     "demand2_generated_at": "2026-12-08 15:12:51",
-    "fail_top3": "无提现失败",
+    "fail_top3": "待补充(每天 15:10 失败核查任务执行后更新)",
     "fail_records": [],
-    "predict": {
-      "today": "2026-12-08",
-      "has_data": true,
-      "demand2_today_pending": 42063.92,
-      "coefficient": 0.65395,
-      "predicted_full": 64322.84,
-      "predict_mode": "weekday",
-      "predict_input": 42063.92,
-      "predict_breakdown": null,
-      "coefficient_source": "自动计算",
-      "total_partial": 42063.92,
-      "total_full": 64322.84
-    },
+    "predict": null,
     "stat_range": "创建时间 = 2026-12-07 ~ 2026-12-07",
     "fail_stat_range": "创建时间 = 2026-12-07 ~ 2026-12-07",
     "history": [
