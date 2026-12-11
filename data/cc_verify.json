@@ -1,18 +1,19 @@
 {
-  "generated_at": "2026-12-10 13:10:55",
+  "generated_at": "2026-12-11 13:20:24",
   "ok": false,
   "summary": {
     "months_checked": 24,
-    "ok": 23,
-    "lag": 0,
+    "ok": 22,
+    "lag": 1,
     "diff": 1,
     "issue_months": [
-      "2026-11"
+      "2026-11",
+      "2026-12"
     ],
     "diff_months": [
       "2026-11"
     ],
-    "page_snapshot": "2026-12-10 11:33:12",
+    "page_snapshot": "2026-12-11 11:32:26",
     "card_csv_snapshot": "2026-12-10 13:01:32",
     "balance_csv_snapshot": "2026-12-10 13:01:32",
     "settle_csv_snapshot": "2026-12-10 13:02:41",
@@ -849,60 +850,88 @@
         {
           "key": "card",
           "label": "消费卡消费金额",
-          "page": 971087.15,
+          "page": 1058253.78,
           "detail": 971087.15,
-          "diff": 0.0,
-          "kind": "ok",
-          "note": ""
+          "diff": 87166.63,
+          "kind": "lag",
+          "note": "页面与每日数据一致（1,058,253.78），是明细 CSV 快照滞后"
         },
         {
           "key": "balance",
           "label": "余额消费金额",
-          "page": 58051.44,
+          "page": 60399.44,
           "detail": 58051.44,
-          "diff": 0.0,
-          "kind": "ok",
-          "note": ""
+          "diff": 2348.0,
+          "kind": "lag",
+          "note": "页面与每日数据一致（60,399.44），是明细 CSV 快照滞后"
         },
         {
           "key": "pre_issued",
           "label": "消费卡预发放金额",
-          "page": 1000484.17,
+          "page": 1104880.09,
           "detail": 1000484.17,
-          "diff": 0.0,
-          "kind": "ok",
-          "note": ""
+          "diff": 104395.92,
+          "kind": "lag",
+          "note": "结算池为历史快照，部分已结算单在明细侧状态回退（改判未结算），故页面 > 明细（差 +104,395.92）。属采集时点差，后续重采自动收敛"
         },
         {
           "key": "card_served",
           "label": "消费卡消费金额（对比 Pages 导出文件）",
-          "page": 971087.15,
+          "page": 1058253.78,
           "detail": 971087.15,
-          "diff": 0.0,
-          "kind": "ok",
+          "diff": 87166.63,
+          "kind": "lag",
           "note": "直接读用户点「导出明细」下载到的那份 xlsx（同一 URL）"
         },
         {
           "key": "balance_served",
           "label": "余额消费金额（对比 Pages 导出文件）",
-          "page": 58051.44,
+          "page": 60399.44,
           "detail": 58051.44,
-          "diff": 0.0,
-          "kind": "ok",
+          "diff": 2348.0,
+          "kind": "lag",
           "note": "直接读用户点「导出明细」下载到的那份 xlsx（同一 URL）"
         },
         {
           "key": "pre_issued_served",
           "label": "消费卡预发放金额（对比 Pages 导出文件）",
-          "page": 1000484.17,
+          "page": 1104880.09,
           "detail": 1000484.17,
-          "diff": 0.0,
-          "kind": "ok",
+          "diff": 104395.92,
+          "kind": "lag",
           "note": "直接读用户点「导出明细」下载到的那份 xlsx（同一 URL）"
         }
       ],
-      "status": "ok",
-      "issues": []
+      "status": "lag",
+      "issues": [
+        {
+          "key": "card",
+          "label": "消费卡消费金额",
+          "page": 1058253.78,
+          "detail": 971087.15,
+          "diff": 87166.63,
+          "kind": "lag",
+          "note": "页面与每日数据一致（1,058,253.78），是明细 CSV 快照滞后"
+        },
+        {
+          "key": "balance",
+          "label": "余额消费金额",
+          "page": 60399.44,
+          "detail": 58051.44,
+          "diff": 2348.0,
+          "kind": "lag",
+          "note": "页面与每日数据一致（60,399.44），是明细 CSV 快照滞后"
+        },
+        {
+          "key": "pre_issued",
+          "label": "消费卡预发放金额",
+          "page": 1104880.09,
+          "detail": 1000484.17,
+          "diff": 104395.92,
+          "kind": "lag",
+          "note": "结算池为历史快照，部分已结算单在明细侧状态回退（改判未结算），故页面 > 明细（差 +104,395.92）。属采集时点差，后续重采自动收敛"
+        }
+      ]
     }
   ],
   "exports": {
