@@ -1,22 +1,21 @@
 {
-  "generated_at": "2026-12-11 13:20:24",
+  "generated_at": "2026-12-14 09:17:55",
   "ok": false,
   "summary": {
     "months_checked": 24,
-    "ok": 22,
-    "lag": 1,
+    "ok": 23,
+    "lag": 0,
     "diff": 1,
     "issue_months": [
-      "2026-11",
-      "2026-12"
+      "2026-11"
     ],
     "diff_months": [
       "2026-11"
     ],
     "page_snapshot": "2026-12-11 11:32:26",
-    "card_csv_snapshot": "2026-12-10 13:01:32",
-    "balance_csv_snapshot": "2026-12-10 13:01:32",
-    "settle_csv_snapshot": "2026-12-10 13:02:41",
+    "card_csv_snapshot": "2026-12-11 13:20:32",
+    "balance_csv_snapshot": "2026-12-11 13:20:33",
+    "settle_csv_snapshot": "2026-12-11 13:21:41",
     "daily_covered_from": "2026-03"
   },
   "checks": [
@@ -851,87 +850,59 @@
           "key": "card",
           "label": "消费卡消费金额",
           "page": 1058253.78,
-          "detail": 971087.15,
-          "diff": 87166.63,
-          "kind": "lag",
-          "note": "页面与每日数据一致（1,058,253.78），是明细 CSV 快照滞后"
+          "detail": 1058253.78,
+          "diff": 0.0,
+          "kind": "ok",
+          "note": ""
         },
         {
           "key": "balance",
           "label": "余额消费金额",
           "page": 60399.44,
-          "detail": 58051.44,
-          "diff": 2348.0,
-          "kind": "lag",
-          "note": "页面与每日数据一致（60,399.44），是明细 CSV 快照滞后"
+          "detail": 60399.44,
+          "diff": 0.0,
+          "kind": "ok",
+          "note": ""
         },
         {
           "key": "pre_issued",
           "label": "消费卡预发放金额",
           "page": 1104880.09,
-          "detail": 1000484.17,
-          "diff": 104395.92,
-          "kind": "lag",
-          "note": "结算池为历史快照，部分已结算单在明细侧状态回退（改判未结算），故页面 > 明细（差 +104,395.92）。属采集时点差，后续重采自动收敛"
+          "detail": 1104880.09,
+          "diff": 0.0,
+          "kind": "ok",
+          "note": ""
         },
         {
           "key": "card_served",
           "label": "消费卡消费金额（对比 Pages 导出文件）",
           "page": 1058253.78,
-          "detail": 971087.15,
-          "diff": 87166.63,
-          "kind": "lag",
+          "detail": 1058253.78,
+          "diff": 0.0,
+          "kind": "ok",
           "note": "直接读用户点「导出明细」下载到的那份 xlsx（同一 URL）"
         },
         {
           "key": "balance_served",
           "label": "余额消费金额（对比 Pages 导出文件）",
           "page": 60399.44,
-          "detail": 58051.44,
-          "diff": 2348.0,
-          "kind": "lag",
+          "detail": 60399.44,
+          "diff": 0.0,
+          "kind": "ok",
           "note": "直接读用户点「导出明细」下载到的那份 xlsx（同一 URL）"
         },
         {
           "key": "pre_issued_served",
           "label": "消费卡预发放金额（对比 Pages 导出文件）",
           "page": 1104880.09,
-          "detail": 1000484.17,
-          "diff": 104395.92,
-          "kind": "lag",
+          "detail": 1104880.09,
+          "diff": 0.0,
+          "kind": "ok",
           "note": "直接读用户点「导出明细」下载到的那份 xlsx（同一 URL）"
         }
       ],
-      "status": "lag",
-      "issues": [
-        {
-          "key": "card",
-          "label": "消费卡消费金额",
-          "page": 1058253.78,
-          "detail": 971087.15,
-          "diff": 87166.63,
-          "kind": "lag",
-          "note": "页面与每日数据一致（1,058,253.78），是明细 CSV 快照滞后"
-        },
-        {
-          "key": "balance",
-          "label": "余额消费金额",
-          "page": 60399.44,
-          "detail": 58051.44,
-          "diff": 2348.0,
-          "kind": "lag",
-          "note": "页面与每日数据一致（60,399.44），是明细 CSV 快照滞后"
-        },
-        {
-          "key": "pre_issued",
-          "label": "消费卡预发放金额",
-          "page": 1104880.09,
-          "detail": 1000484.17,
-          "diff": 104395.92,
-          "kind": "lag",
-          "note": "结算池为历史快照，部分已结算单在明细侧状态回退（改判未结算），故页面 > 明细（差 +104,395.92）。属采集时点差，后续重采自动收敛"
-        }
-      ]
+      "status": "ok",
+      "issues": []
     }
   ],
   "exports": {
@@ -1047,28 +1018,28 @@
     },
     "2026-11": {
       "exists": true,
-      "mtime": "2026-12-10 13:04:12",
-      "size": 5116480
+      "mtime": "2026-12-11 13:23:09",
+      "size": 5116479
     },
     "2026-12": {
       "exists": true,
-      "mtime": "2026-12-10 13:04:27",
-      "size": 1847201
+      "mtime": "2026-12-11 13:23:23",
+      "size": 2057769
     }
   },
   "served": {
     "2026-12": {
       "消费卡收支明细统计": {
-        "sum": 971087.15,
-        "rows": 1040
+        "sum": 1058253.78,
+        "rows": 1135
       },
       "马上来旗舰版账户": {
-        "sum": 58051.44,
-        "rows": 75
+        "sum": 60399.44,
+        "rows": 79
       },
       "车主结算单": {
-        "sum": 1000484.17,
-        "rows": 7849
+        "sum": 1104880.09,
+        "rows": 8801
       }
     },
     "2026-11": {
