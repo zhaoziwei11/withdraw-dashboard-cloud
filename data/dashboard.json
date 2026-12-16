@@ -1,15 +1,15 @@
 {
   "report": {
     "date": "2026-12-16",
-    "generated_at": "2026-12-15 08:56:48",
+    "generated_at": "2026-12-16 08:55:07",
     "fail_generated_at": "2026-12-15 15:10:32",
     "demand2_generated_at": "2026-12-15 15:10:54",
     "source": "https://chengyun.91msl.com/financial-center/settlement-manage/carrier-withdrawal-manage",
     "stat_range": "创建时间 = 2026-12-15 ~ 2026-12-15",
-    "pending_amount": 1463289.65,
-    "pending_count": 506,
-    "all_amount": null,
-    "all_count": null,
+    "pending_amount": 698745.69,
+    "pending_count": 365,
+    "all_amount": 698745.69,
+    "all_count": 365,
     "fail_top3": "1. 司机姓名：徐成<br>手机号：13379399007<br>银行卡号：6212262610003827619<br>提现金额：¥1,371.49<br>交易状态：提现失败<br>失败原因：对方银行拒绝。交易失败，请联系收方或其所属银行核实<br><br>2. 司机姓名：陈绪德<br>手机号：13891410868<br>银行卡号：6222032610006183992<br>提现金额：¥5,130.19<br>交易状态：提现失败<br>失败原因：对方银行拒绝。交易失败，请联系收方或其所属银行核实<br><br>3. 司机姓名：刘三春<br>手机号：13335324417<br>银行卡号：6217212610001377443<br>提现金额：¥2,800.00<br>交易状态：提现失败<br>失败原因：对方银行拒绝。交易失败，请联系收方或其所属银行核实<br><br>4. 司机姓名：王振刚<br>手机号：13259335723<br>银行卡号：6222032610002381459<br>提现金额：¥4,980.00<br>交易状态：提现失败<br>失败原因：对方银行拒绝。交易失败，请联系收方或其所属银行核实",
     "demand2_note": "待补充(每天 15:10 任务执行后更新)",
     "coeff_active": {
@@ -25,9 +25,9 @@
       {
         "date": "2026-12-15",
         "predicted": 667708.63,
-        "actual": null,
-        "diff": null,
-        "pct": null
+        "actual": 698745.69,
+        "diff": 31037.06,
+        "pct": "4.65%"
       },
       {
         "date": "2026-12-14",
@@ -61,16 +61,31 @@
   },
   "history": [
     {
+      "run_date": "2026-12-16",
+      "pending_amount": 698745.69,
+      "pending_count": 365,
+      "today_15": null,
+      "coefficient": "",
+      "predicted_full": null,
+      "actual_next_day_09": null,
+      "diff": null,
+      "diff_pct": "",
+      "status": "",
+      "daily": [],
+      "stat_range_start": "2026-12-15",
+      "stat_range_end": "2026-12-15"
+    },
+    {
       "run_date": "2026-12-15",
       "pending_amount": 1463289.65,
       "pending_count": 506,
       "today_15": 507933.3,
       "coefficient": "0.7607",
       "predicted_full": 667708.63,
-      "actual_next_day_09": null,
-      "diff": null,
-      "diff_pct": "",
-      "status": "pending",
+      "actual_next_day_09": 698745.69,
+      "diff": 31037.06,
+      "diff_pct": "4.65",
+      "status": "compared",
       "daily": [],
       "stat_range_start": "2026-12-14",
       "stat_range_end": "2026-12-14"
@@ -1511,7 +1526,7 @@
   ],
   "predict": {
     "today": "2026-12-16",
-    "has_data": false,
+    "has_data": true,
     "demand2_today_pending": null,
     "coefficient": 0.760711,
     "predicted_full": null,
@@ -1572,10 +1587,10 @@
       "coefficient": "0.760711",
       "predicted_full": 667708.63,
       "mode": "weekday",
-      "actual_next_day_09": null,
-      "diff": null,
-      "diff_pct": "",
-      "status": "pending"
+      "actual_next_day_09": 698745.69,
+      "diff": 31037.06,
+      "diff_pct": "4.65",
+      "status": "compared"
     },
     {
       "predict_date": "2026-12-14",
@@ -2471,10 +2486,10 @@
   ],
   "status": {
     "today": "2026-12-16",
-    "report_exists": false,
-    "report_time": null,
-    "pending_status": "未生成",
-    "fail_status": "未运行"
+    "report_exists": true,
+    "report_time": "2026-12-16 08:55:07",
+    "pending_status": "已生成 ¥698,745.69 / 365 笔",
+    "fail_status": "有失败 (4 条)"
   },
   "settings": {
     "pending": {
