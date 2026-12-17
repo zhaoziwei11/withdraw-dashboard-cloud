@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "generated_at": "2026-12-16 13:06:11",
-  "last_counted": "2026-12-15",
+  "generated_at": "2026-12-17 13:21:15",
+  "last_counted": "2026-12-16",
   "settlement_daily": {
     "2026-09-23": {
       "count": 485,
@@ -59848,6 +59848,12 @@
       "card_amount": -130841.95,
       "flag_count": 5,
       "flag_amount": -1415.3
+    },
+    "2026-12-16": {
+      "card_count": 107,
+      "card_amount": -108285.63999999998,
+      "flag_count": 1,
+      "flag_amount": -338.0
     }
   }
 }
