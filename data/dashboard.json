@@ -2497,8 +2497,8 @@
   ],
   "status": {
     "today": "2026-12-17",
-    "report_exists": false,
-    "report_time": null,
+    "report_exists": true,
+    "report_time": "2026-12-17 09:36:40",
     "pending_status": "未生成",
     "fail_status": "未运行"
   },
