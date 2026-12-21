@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "generated_at": "2026-12-20 16:07:52",
-  "last_counted": "2026-12-17",
+  "generated_at": "2026-12-21 14:51:06",
+  "last_counted": "2026-12-20",
   "settlement_daily": {
     "2026-09-23": {
       "count": 485,
@@ -61530,35 +61530,15 @@
     }
   },
   "settlement_pending": {
-    "CYD2026121724737521": {
-      "wb": "CYD2026121724737521",
+    "CYD2026122024871647": {
+      "wb": "CYD2026122024871647",
       "freight_status": "待司机确认交货",
       "card_status": "待司机确认交货",
-      "create_time": "2026-12-17 17:21:10",
+      "create_time": "2026-12-21 07:21:14",
       "settle_time": "",
-      "amount": 1069.33,
-      "first_seen": "2026-12-18",
-      "last_checked": "2026-12-20"
-    },
-    "CYD2026121851313387": {
-      "wb": "CYD2026121851313387",
-      "freight_status": "待司机确认交货",
-      "card_status": "待司机确认交货",
-      "create_time": "2026-12-19 02:42:12",
-      "settle_time": "",
-      "amount": 1040.88,
-      "first_seen": "2026-12-20",
-      "last_checked": "2026-12-20"
-    },
-    "CYD2026121847722127": {
-      "wb": "CYD2026121847722127",
-      "freight_status": "待司机确认交货",
-      "card_status": "待司机确认交货",
-      "create_time": "2026-12-19 01:42:12",
-      "settle_time": "",
-      "amount": 978.72,
-      "first_seen": "2026-12-20",
-      "last_checked": "2026-12-20"
+      "amount": 947.07,
+      "first_seen": "2026-12-21",
+      "last_checked": "2026-12-21"
     }
   },
   "consume_daily": {
@@ -62083,6 +62063,24 @@
       "card_amount": -152472.86000000002,
       "flag_count": 6,
       "flag_amount": -8326.48
+    },
+    "2026-12-20": {
+      "card_count": 69,
+      "card_amount": -60117.5,
+      "flag_count": 4,
+      "flag_amount": -5297.5
+    },
+    "2026-12-19": {
+      "card_count": 98,
+      "card_amount": -90219.65000000001,
+      "flag_count": 8,
+      "flag_amount": -9863.5
+    },
+    "2026-12-18": {
+      "card_count": 112,
+      "card_amount": -110893.42000000001,
+      "flag_count": 6,
+      "flag_amount": -6923.0
     }
   }
 }
