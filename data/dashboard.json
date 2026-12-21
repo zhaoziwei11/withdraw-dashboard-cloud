@@ -13,14 +13,14 @@
     "fail_top3": "待补充(每天 15:10 任务执行后更新)",
     "demand2_note": "待补充(每天 15:10 任务执行后更新)",
     "coeff_active": {
-      "coeff": 0.760711,
-      "pooled": 0.760266,
-      "range": "2026-11-14 ~ 2026-12-13",
+      "coeff": 0.734598,
+      "pooled": 0.728569,
+      "range": "2026-11-21 ~ 2026-12-20",
       "days": 30,
-      "rows": 5392
+      "rows": 4667
     },
-    "partial_total": 7762632.58,
-    "full_total": 10210413.69,
+    "partial_total": 6525294.95,
+    "full_total": 8956322.48,
     "forecast_diff": [
       {
         "date": "2026-12-18",
@@ -1574,55 +1574,55 @@
     "today": "2026-12-21",
     "has_data": true,
     "demand2_today_pending": null,
-    "coefficient": 0.760711,
+    "coefficient": 0.734598,
     "predicted_full": null,
     "predict_mode": null,
     "predict_breakdown": null,
-    "coefficient_source": "2026-11-14 ~ 2026-12-13, 5392 行",
-    "total_partial": 7762632.58,
-    "total_full": 10210413.69
+    "coefficient_source": "2026-11-21 ~ 2026-12-20, 4667 行",
+    "total_partial": 6525294.95,
+    "total_full": 8956322.48
   },
   "coefficient": {
     "active": "1m",
     "sets": {
       "1m": {
         "label": "近1月",
-        "coeff": 0.760711,
-        "coeff_all": 0.711957,
-        "coeff_weekday": 0.760711,
-        "pooled": 0.760266,
-        "range": "2026-11-14 ~ 2026-12-13",
+        "coeff": 0.734598,
+        "coeff_all": 0.707528,
+        "coeff_weekday": 0.734598,
+        "pooled": 0.728569,
+        "range": "2026-11-21 ~ 2026-12-20",
         "days": 30,
-        "rows": 5392,
-        "total_partial": 7762632.58,
-        "total_full": 10210413.69,
-        "computed_at": "2026-12-14T10:01:19.532960"
+        "rows": 4667,
+        "total_partial": 6525294.95,
+        "total_full": 8956322.48,
+        "computed_at": "2026-12-21T10:01:15.806490"
       },
       "2m": {
         "label": "近2月",
-        "coeff": 0.749689,
-        "coeff_all": 0.718974,
-        "coeff_weekday": 0.749689,
-        "pooled": 0.751464,
-        "range": "2026-10-15 ~ 2026-12-13",
+        "coeff": 0.744014,
+        "coeff_all": 0.717913,
+        "coeff_weekday": 0.744014,
+        "pooled": 0.751774,
+        "range": "2026-10-22 ~ 2026-12-20",
         "days": 60,
-        "rows": 11617,
-        "total_partial": 16118739.75,
-        "total_full": 21449778.39,
-        "computed_at": "2026-12-14T10:01:19.532960"
+        "rows": 11194,
+        "total_partial": 16092270.41,
+        "total_full": 21405716.19,
+        "computed_at": "2026-12-21T10:01:15.806490"
       },
       "3m": {
         "label": "近3月",
-        "coeff": 0.737213,
-        "coeff_all": 0.689409,
-        "coeff_weekday": 0.737213,
-        "pooled": 0.746308,
-        "range": "2026-09-15 ~ 2026-12-13",
+        "coeff": 0.73856,
+        "coeff_all": 0.695722,
+        "coeff_weekday": 0.73856,
+        "pooled": 0.746668,
+        "range": "2026-09-22 ~ 2026-12-20",
         "days": 90,
-        "rows": 13541,
-        "total_partial": 19152851.32,
-        "total_full": 25663482.05,
-        "computed_at": "2026-12-14T10:01:19.532960"
+        "rows": 14302,
+        "total_partial": 20620876.86,
+        "total_full": 27617198.14,
+        "computed_at": "2026-12-21T10:01:15.806490"
       }
     }
   },
