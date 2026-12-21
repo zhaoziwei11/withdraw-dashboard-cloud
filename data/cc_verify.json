@@ -1,18 +1,19 @@
 {
-  "generated_at": "2026-12-20 16:19:11",
+  "generated_at": "2026-12-21 14:45:45",
   "ok": false,
   "summary": {
     "months_checked": 24,
-    "ok": 23,
-    "lag": 0,
+    "ok": 22,
+    "lag": 1,
     "diff": 1,
     "issue_months": [
-      "2026-11"
+      "2026-11",
+      "2026-12"
     ],
     "diff_months": [
       "2026-11"
     ],
-    "page_snapshot": "2026-12-18 11:32:48",
+    "page_snapshot": "2026-12-21 11:32:57",
     "card_csv_snapshot": "2026-12-20 16:04:11",
     "balance_csv_snapshot": "2026-12-20 16:04:11",
     "settle_csv_snapshot": "2026-12-20 16:05:42",
@@ -849,33 +850,79 @@
         {
           "key": "card",
           "label": "消费卡消费金额",
-          "page": 1896851.57,
-          "detail": 1896851.57,
-          "diff": 0.0,
-          "kind": "ok",
-          "note": ""
+          "page": 2158082.14,
+          "detail": 2097964.64,
+          "diff": 60117.5,
+          "kind": "lag",
+          "note": "页面与每日数据一致（2,158,082.14），是明细 CSV 快照滞后"
         },
         {
           "key": "balance",
           "label": "余额消费金额",
-          "page": 95681.86,
-          "detail": 95681.86,
+          "page": 117765.86,
+          "detail": 112468.36,
+          "diff": 5297.5,
+          "kind": "lag",
+          "note": "页面与每日数据一致（117,765.86），是明细 CSV 快照滞后"
+        },
+        {
+          "key": "pre_issued",
+          "label": "消费卡预发放金额",
+          "page": 1886963.06,
+          "detail": 1886963.06,
           "diff": 0.0,
           "kind": "ok",
           "note": ""
         },
         {
-          "key": "pre_issued",
-          "label": "消费卡预发放金额",
-          "page": 1886762.21,
-          "detail": 1886762.21,
+          "key": "card_served",
+          "label": "消费卡消费金额（对比 Pages 导出文件）",
+          "page": 2158082.14,
+          "detail": 2097964.64,
+          "diff": 60117.5,
+          "kind": "lag",
+          "note": "直接读用户点「导出明细」下载到的那份 xlsx（同一 URL）"
+        },
+        {
+          "key": "balance_served",
+          "label": "余额消费金额（对比 Pages 导出文件）",
+          "page": 117765.86,
+          "detail": 112468.36,
+          "diff": 5297.5,
+          "kind": "lag",
+          "note": "直接读用户点「导出明细」下载到的那份 xlsx（同一 URL）"
+        },
+        {
+          "key": "pre_issued_served",
+          "label": "消费卡预发放金额（对比 Pages 导出文件）",
+          "page": 1886963.06,
+          "detail": 1886963.06,
           "diff": 0.0,
           "kind": "ok",
-          "note": ""
+          "note": "直接读用户点「导出明细」下载到的那份 xlsx（同一 URL）"
         }
       ],
-      "status": "ok",
-      "issues": []
+      "status": "lag",
+      "issues": [
+        {
+          "key": "card",
+          "label": "消费卡消费金额",
+          "page": 2158082.14,
+          "detail": 2097964.64,
+          "diff": 60117.5,
+          "kind": "lag",
+          "note": "页面与每日数据一致（2,158,082.14），是明细 CSV 快照滞后"
+        },
+        {
+          "key": "balance",
+          "label": "余额消费金额",
+          "page": 117765.86,
+          "detail": 112468.36,
+          "diff": 5297.5,
+          "kind": "lag",
+          "note": "页面与每日数据一致（117,765.86），是明细 CSV 快照滞后"
+        }
+      ]
     }
   ],
   "exports": {
@@ -991,18 +1038,29 @@
     },
     "2026-11": {
       "exists": true,
-      "mtime": "2026-12-18 13:05:38",
-      "size": 5116482
+      "mtime": "2026-12-20 16:07:15",
+      "size": 5116480
     },
     "2026-12": {
       "exists": true,
-      "mtime": "2026-12-18 13:06:09",
-      "size": 3471773
+      "mtime": "2026-12-20 16:07:39",
+      "size": 3913861
     }
   },
   "served": {
     "2026-12": {
-      "_error": "The read operation timed out"
+      "消费卡收支明细统计": {
+        "sum": 2097964.64,
+        "rows": 2239
+      },
+      "马上来旗舰版账户": {
+        "sum": 112468.36,
+        "rows": 138
+      },
+      "车主结算单": {
+        "sum": 1886963.06,
+        "rows": 15709
+      }
     },
     "2026-11": {
       "消费卡收支明细统计": {
