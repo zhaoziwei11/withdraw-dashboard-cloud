@@ -1,15 +1,15 @@
 {
   "report": {
-    "date": "2026-12-20",
-    "generated_at": "2026-12-18 08:51:37",
+    "date": "2026-12-21",
+    "generated_at": "2026-12-21 08:51:59",
     "fail_generated_at": "2026-12-18 15:11:04",
     "demand2_generated_at": "2026-12-18 15:11:34",
     "source": "https://chengyun.91msl.com/financial-center/settlement-manage/carrier-withdrawal-manage",
-    "stat_range": "创建时间 = 2026-12-19 ~ 2026-12-19",
-    "pending_amount": 170786.92,
-    "pending_count": 75,
-    "all_amount": null,
-    "all_count": null,
+    "stat_range": "创建时间 = 2026-12-18 ~ 2026-12-20",
+    "pending_amount": 152815.75,
+    "pending_count": 55,
+    "all_amount": 152815.75,
+    "all_count": 55,
     "fail_top3": "待补充(每天 15:10 任务执行后更新)",
     "demand2_note": "待补充(每天 15:10 任务执行后更新)",
     "coeff_active": {
@@ -25,9 +25,9 @@
       {
         "date": "2026-12-18",
         "predicted": 55056.03,
-        "actual": null,
-        "diff": null,
-        "pct": null
+        "actual": 152815.75,
+        "diff": 97759.72,
+        "pct": "177.56%"
       },
       {
         "date": "2026-12-17",
@@ -61,16 +61,47 @@
   },
   "history": [
     {
+      "run_date": "2026-12-21",
+      "pending_amount": 152815.75,
+      "pending_count": 55,
+      "today_15": null,
+      "coefficient": "",
+      "predicted_full": null,
+      "actual_next_day_09": null,
+      "diff": null,
+      "diff_pct": "",
+      "status": "",
+      "daily": [
+        {
+          "date": "2026-12-18",
+          "count": 29,
+          "amount": 64375.6
+        },
+        {
+          "date": "2026-12-19",
+          "count": 18,
+          "amount": 68808.8
+        },
+        {
+          "date": "2026-12-20",
+          "count": 8,
+          "amount": 19631.35
+        }
+      ],
+      "stat_range_start": "2026-12-18",
+      "stat_range_end": "2026-12-20"
+    },
+    {
       "run_date": "2026-12-18",
       "pending_amount": 170786.92,
       "pending_count": 75,
       "today_15": 41881.73,
       "coefficient": "0.7607",
       "predicted_full": 55056.03,
-      "actual_next_day_09": null,
-      "diff": null,
-      "diff_pct": "",
-      "status": "pending",
+      "actual_next_day_09": 152815.75,
+      "diff": 97759.72,
+      "diff_pct": "177.56",
+      "status": "compared",
       "daily": [],
       "stat_range_start": "2026-12-17",
       "stat_range_end": "2026-12-17"
@@ -1540,8 +1571,8 @@
     }
   ],
   "predict": {
-    "today": "2026-12-20",
-    "has_data": false,
+    "today": "2026-12-21",
+    "has_data": true,
     "demand2_today_pending": null,
     "coefficient": 0.760711,
     "predicted_full": null,
@@ -1602,10 +1633,10 @@
       "coefficient": "0.760711",
       "predicted_full": 55056.03,
       "mode": "weekday",
-      "actual_next_day_09": null,
-      "diff": null,
-      "diff_pct": "",
-      "status": "pending"
+      "actual_next_day_09": 152815.75,
+      "diff": 97759.72,
+      "diff_pct": "177.56",
+      "status": "compared"
     },
     {
       "predict_date": "2026-12-17",
@@ -2533,10 +2564,10 @@
     }
   ],
   "status": {
-    "today": "2026-12-20",
+    "today": "2026-12-21",
     "report_exists": true,
-    "report_time": "2026-12-20 16:02:08",
-    "pending_status": "未生成",
+    "report_time": "2026-12-21 08:51:59",
+    "pending_status": "已生成 ¥152,815.75 / 55 笔",
     "fail_status": "未运行"
   },
   "settings": {
@@ -2593,9 +2624,9 @@
   },
   "_synced_from": "local-files-v2",
   "withdrawal": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "collected": false,
-    "collected_note": "今日(2026-12-20)尚未采集到提现管理数据，当前显示的是最近一次成功采集（运行日 2026-12-10）的值。最常见原因是提现管理站点登录态失效，需人工重新登录后补跑。",
+    "collected_note": "今日(2026-12-21)尚未采集到提现管理数据，当前显示的是最近一次成功采集（运行日 2026-12-10）的值。最常见原因是提现管理站点登录态失效，需人工重新登录后补跑。",
     "pending_amount": 115668.58,
     "pending_count": 28,
     "generated_at": "2026-12-10 08:54:03",
@@ -2605,7 +2636,7 @@
     "fail_records": [],
     "predict": null,
     "stat_range": "创建时间 = 2026-12-09 ~ 2026-12-09",
-    "fail_stat_range": "创建时间 = 2026-12-18 ~ 2026-12-19",
+    "fail_stat_range": "创建时间 = 2026-12-18 ~ 2026-12-20",
     "history": [
       {
         "run_date": "2026-09-03",
