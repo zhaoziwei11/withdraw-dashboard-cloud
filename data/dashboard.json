@@ -2,8 +2,8 @@
   "report": {
     "date": "2026-12-24",
     "generated_at": "2026-12-24 08:52:58",
-    "fail_generated_at": "2026-12-23 15:11:00",
-    "demand2_generated_at": "2026-12-23 15:11:22",
+    "fail_generated_at": "2026-12-24 15:11:01",
+    "demand2_generated_at": "2026-12-24 15:11:30",
     "source": "https://chengyun.91msl.com/financial-center/settlement-manage/carrier-withdrawal-manage",
     "stat_range": "创建时间 = 2026-12-23 ~ 2026-12-23",
     "pending_amount": 273318.84,
@@ -11,7 +11,7 @@
     "all_amount": 273318.8400000001,
     "all_count": 190,
     "fail_top3": "无提现失败",
-    "demand2_note": "待补充(每天 15:10 任务执行后更新)",
+    "demand2_note": "当天 0~15 点待提现 <b>¥186,458.91</b> · 系数 <b>0.734598</b> · 预测当天全天(0~24) <b>¥253,824.42</b>",
     "coeff_active": {
       "coeff": 0.734598,
       "pooled": 0.728569,
@@ -22,6 +22,13 @@
     "partial_total": 6525294.95,
     "full_total": 8956322.48,
     "forecast_diff": [
+      {
+        "date": "2026-12-24",
+        "predicted": 253824.42,
+        "actual": null,
+        "diff": null,
+        "pct": null
+      },
       {
         "date": "2026-12-23",
         "predicted": 283545.01,
@@ -49,13 +56,6 @@
         "actual": 152815.75,
         "diff": 97759.72,
         "pct": "177.56%"
-      },
-      {
-        "date": "2026-12-17",
-        "predicted": 156930.36,
-        "actual": 170786.92,
-        "diff": 13856.56,
-        "pct": "8.83%"
       }
     ]
   },
@@ -64,13 +64,13 @@
       "run_date": "2026-12-24",
       "pending_amount": 273318.84,
       "pending_count": 190,
-      "today_15": null,
-      "coefficient": "",
-      "predicted_full": null,
+      "today_15": 186458.91,
+      "coefficient": "0.7346",
+      "predicted_full": 253824.42,
       "actual_next_day_09": null,
       "diff": null,
       "diff_pct": "",
-      "status": "",
+      "status": "pending",
       "daily": [],
       "stat_range_start": "2026-12-23",
       "stat_range_end": "2026-12-23"
@@ -1618,10 +1618,10 @@
   "predict": {
     "today": "2026-12-24",
     "has_data": true,
-    "demand2_today_pending": null,
+    "demand2_today_pending": 186458.91,
     "coefficient": 0.734598,
-    "predicted_full": null,
-    "predict_mode": null,
+    "predicted_full": 253824.42,
+    "predict_mode": "weekday",
     "predict_breakdown": null,
     "coefficient_source": "2026-11-21 ~ 2026-12-20, 4667 行",
     "total_partial": 6525294.95,
@@ -1672,6 +1672,17 @@
     }
   },
   "forecast_diff": [
+    {
+      "predict_date": "2026-12-24",
+      "today_pending_15": 186458.91,
+      "coefficient": "0.734598",
+      "predicted_full": 253824.42,
+      "mode": "weekday",
+      "actual_next_day_09": null,
+      "diff": null,
+      "diff_pct": "",
+      "status": "pending"
+    },
     {
       "predict_date": "2026-12-23",
       "today_pending_15": 208291.6,
@@ -2644,7 +2655,7 @@
   "status": {
     "today": "2026-12-24",
     "report_exists": true,
-    "report_time": "2026-12-24 08:52:58",
+    "report_time": "2026-12-24 15:11:30",
     "pending_status": "已生成 ¥273,318.84 / 190 笔",
     "fail_status": "无失败"
   },
