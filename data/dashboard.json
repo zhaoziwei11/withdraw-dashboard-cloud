@@ -2654,8 +2654,8 @@
   ],
   "status": {
     "today": "2026-12-25",
-    "report_exists": false,
-    "report_time": null,
+    "report_exists": true,
+    "report_time": "2026-12-25 09:22:06",
     "pending_status": "未生成",
     "fail_status": "未运行"
   },
