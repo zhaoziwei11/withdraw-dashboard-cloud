@@ -1,11 +1,11 @@
 {
   "report": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "generated_at": "2026-12-24 08:52:58",
     "fail_generated_at": "2026-12-24 15:11:01",
     "demand2_generated_at": "2026-12-24 15:11:30",
     "source": "https://chengyun.91msl.com/financial-center/settlement-manage/carrier-withdrawal-manage",
-    "stat_range": "创建时间 = 2026-12-25 ~ 2026-12-27",
+    "stat_range": "创建时间 = 2026-12-28 ~ 2026-12-28",
     "pending_amount": 273318.84,
     "pending_count": 190,
     "all_amount": null,
@@ -1616,7 +1616,7 @@
     }
   ],
   "predict": {
-    "today": "2026-12-28",
+    "today": "2026-12-29",
     "has_data": false,
     "demand2_today_pending": null,
     "coefficient": 0.734598,
@@ -2653,9 +2653,9 @@
     }
   ],
   "status": {
-    "today": "2026-12-28",
-    "report_exists": true,
-    "report_time": "2026-12-28 09:28:35",
+    "today": "2026-12-29",
+    "report_exists": false,
+    "report_time": null,
     "pending_status": "未生成",
     "fail_status": "未运行"
   },
@@ -2713,9 +2713,9 @@
   },
   "_synced_from": "local-files-v2",
   "withdrawal": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "collected": false,
-    "collected_note": "今日(2026-12-28)尚未采集到提现管理数据，当前显示的是最近一次成功采集（运行日 2026-12-10）的值。最常见原因是提现管理站点登录态失效，需人工重新登录后补跑。",
+    "collected_note": "今日(2026-12-29)尚未采集到提现管理数据，当前显示的是最近一次成功采集（运行日 2026-12-10）的值。最常见原因是提现管理站点登录态失效，需人工重新登录后补跑。",
     "pending_amount": 115668.58,
     "pending_count": 28,
     "generated_at": "2026-12-10 08:54:03",
@@ -2725,7 +2725,7 @@
     "fail_records": [],
     "predict": null,
     "stat_range": "创建时间 = 2026-12-09 ~ 2026-12-09",
-    "fail_stat_range": "创建时间 = 2026-12-25 ~ 2026-12-27",
+    "fail_stat_range": "创建时间 = 2026-12-28 ~ 2026-12-28",
     "history": [
       {
         "run_date": "2026-09-03",
